@@ -1,8 +1,8 @@
 ### Hi, I'm Dario Hendrickse
 
-Final-year Application Development student (graduating 2026), looking for a **junior / graduate developer role**: backend, full-stack, cloud or data.
+Recent graduate from Emeris looking for a **junior / graduate developer role**. Completed my three-year degree, **Bachelor of Computer and Information Sciences in Application Development**, in 2026.
 
-I like building things that are secure, tested and actually deployed, not just "works on my machine".
+I like building things.
 
 **Featured projects**
 
@@ -20,4 +20,4 @@ I like building things that are secure, tested and actually deployed, not just "
 - **Cloud and tooling:** Azure, Docker, GitHub Actions, Git
 - **Mobile:** Android (Kotlin), learning Flutter
 
-📫 [LinkedIn](https://linkedin.com/in/dario-hendrickse)
+[LinkedIn](https://linkedin.com/in/dario-hendrickse)
